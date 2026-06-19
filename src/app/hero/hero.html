@@ -1,0 +1,44 @@
+    <div class="hero">
+    <div class="heroPhoto">
+        <h1>WHERE DO YOU WANT TO TRAVEL?</h1>
+        <p> <i class="fa-solid fa-arrow-down" style="color: black;"></i> </p>
+    </div>
+    <div class="tours">
+        <div class="subheader">
+        <p>Lets Plan Your Vacation</p>
+        </div>
+        <div class="filters">
+            <p><i class="fa-solid fa-location-dot" style="color: rgb(27, 31, 35);"></i> Location</p>
+            <p><i class="fa-solid fa-calendar-days" style="color: rgb(27, 31, 35);"></i> Dates</p>
+            <p><i class="fa-solid fa-bicycle" style="color: rgb(27, 31, 35);"></i> Tour Type</p>
+            <button class="viewTours">View Tours</button>
+        </div>
+    </div>
+    
+    <div class="hero2">
+        <div class="miniheader">
+        <p>Locations</p>
+        </div>
+        <div class="gridLocations">
+            @for (item of gridTemplate; track $index) {
+            <div class="gridCard">
+                <div class="gridImage">
+                    <img [src]="item.image" alt="">
+                </div>
+                <div class="gridName">
+                    <h4>{{item.name}}</h4>
+                </div>
+                <div class="gridDescription">
+                    <p>{{item.description}}</p>
+                </div>
+                
+            </div>
+            }
+        </div>
+
+
+    </div>
+    </div>
+
+
+    <!-- F3653D -->
